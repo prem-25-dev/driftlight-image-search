@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Driftlight — Image Search</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◐</span>
+      <span class="brand-name">Driftlight</span>
+    </div>
+    <p class="tagline">Find pictures that make you pause.</p>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <h1>What are you looking for today?</h1>
+      <p class="hero-sub">Type a topic, pick a mood, or tap a quick pick below.</p>
+
+      <form id="search-form" class="search-form" role="search">
+        <label for="search-input" class="sr-only">Search for images</label>
+        <input
+          id="search-input"
+          name="query"
+          type="search"
+          placeholder="e.g. sunrise over mountains"
+          autocomplete="off"
+        />
+        <button id="search-button" type="submit" class="btn btn-primary">Search</button>
+        <button id="clear-button" type="button" class="btn btn-ghost">Clear</button>
+      </form>
+
+      <div class="chips" aria-label="Quick picks">
+        <button type="button" class="chip">Golden hour</button>
+        <button type="button" class="chip">Rainforest</button>
+        <button type="button" class="chip">Old cities</button>
+        <button type="button" class="chip">Night sky</button>
+        <button type="button" class="chip">Street food</button>
+      </div>
+    </section>
+
+    <section class="results-area" aria-live="polite">
+      <div class="results-bar">
+        <p id="result-count" class="result-count">Showing 0 results</p>
+        <p class="result-hint">Results appear in a grid that adapts to your screen.</p>
+      </div>
+
+      <div id="empty-state" class="empty-state">
+        <span class="empty-icon" aria-hidden="true">✦</span>
+        <h2>Search to see results</h2>
+        <p>Your picks will land here as a grid of cards.</p>
+      </div>
+
+      <section id="results" class="results" aria-label="Image results"></section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Driftlight · Part 1 scaffold</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
